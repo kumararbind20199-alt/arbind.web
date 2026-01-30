@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arbind Kumar | Accounting Services</title>
+
+<style>
+:root{
+  --green:#4CAF50;
+  --light-green:#e8f5e9;
+  --glass:rgba(255,255,255,0.55);
+}
+
+body{
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(120deg,#e0f7fa,#e8f5e9);
+  background-image:url("https://www.transparenttextures.com/patterns/doodles.png");
+  background-attachment:fixed;
+}
+
+/* Glass Effect */
+.glass{
+  background:var(--glass);
+  backdrop-filter: blur(15px);
+  border-radius:20px;
+  padding:25px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+header{
+  padding:40px 20px;
+  text-align:center;
+}
+
+h1,h2{
+  color:#2e7d32;
+}
+
+button{
+  background:var(--green);
+  color:white;
+  border:none;
+  padding:12px 20px;
+  border-radius:25px;
+  cursor:pointer;
+  margin:5px;
+}
+
+button:hover{
+  opacity:0.9;
+}
+
+section{
+  padding:40px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  text-align:center;
+}
+
+.price{
+  font-size:26px;
+  color:#1b5e20;
+}
+
+/* WhatsApp Floating Button */
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:white;
+  padding:15px 18px;
+  border-radius:50%;
+  font-size:22px;
+  text-decoration:none;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<header class="glass">
+  <h1>Arbind Kumar</h1>
+  <p>Professional Accounting & Tax Services</p>
+
+  <a href="mailto:kumararbind20199@gmail.com">
+    <button>Email Me</button>
+  </a>
+
+  <a href="https://wa.me/919905613305?text=Hello%20I%20want%20to%20hire%20you">
+    <button>Hire Me</button>
+  </a>
+</header>
+
+<section class="glass">
+  <h2>My Services</h2>
+
+  <div class="cards">
+
+    <div class="card glass">
+      <h3>Accounting</h3>
+      <p>Sales, Purchase, Payment, Receipt, Account Books</p>
+      <button onclick="book('Accounting Services')">Book Now</button>
+    </div>
+
+    <div class="card glass">
+      <h3>GST Filing</h3>
+      <p>Monthly / Quarterly GST Returns</p>
+      <button onclick="book('GST Filing')">Book Now</button>
+    </div>
+
+    <div class="card glass">
+      <h3>Final Accounts</h3>
+      <p>Trial Balance, P&L Account</p>
+      <button onclick="book('Final Accounts')">Book Now</button>
+    </div>
+
+  </div>
+</section>
+
+<section class="glass">
+  <h2>Experience</h2>
+  <p>
+    I have <b>2+ years of experience</b> in Accounting including Sales, Purchase,
+    Payment, Receipt, Account Books, Trial Balance and Profit & Loss Account.
+    I also have <b>experience certificate proof</b>.
+  </p>
+</section>
+
+<section class="glass">
+  <h2>Pricing Plans</h2>
+
+  <div class="cards">
+
+    <div class="card glass">
+      <h3>Basic</h3>
+      <p class="price">₹999 / month</p>
+      <p>GST Filing + Basic Reports</p>
+      <button onclick="book('Basic Plan ₹999')">Book Now</button>
+    </div>
+
+    <div class="card glass">
+      <h3>Professional</h3>
+      <p class="price">₹2499 / month</p>
+      <p>Tax + GST + Accounting</p>
+      <button onclick="book('Professional Plan ₹2499')">Book Now</button>
+    </div>
+
+    <div class="card glass">
+      <h3>Business</h3>
+      <p class="price">₹4999 / month</p>
+      <p>Full Business Accounting</p>
+      <button onclick="book('Business Plan ₹4999')">Book Now</button>
+    </div>
+
+  </div>
+</section>
+
+<section class="glass">
+  <h2>Client Testimonials</h2>
+  ⭐ "Very accurate & reliable service."<br>
+  ⭐ "Saved me money on taxes!"<br>
+  ⭐ "Highly recommended accountant."
+</section>
+
+<section class="glass">
+  <h2>About & Contact</h2>
+  <p>
+    📧 Email: <a href="mailto:kumararbind20199@gmail.com">kumararbind20199@gmail.com</a><br>
+    📞 Phone: 9905613305<br>
+    📍 Address: Pakur, Jharkhand (India)
+  </p>
+</section>
+
+<!-- Floating WhatsApp -->
+<a class="whatsapp" 
+href="https://wa.me/919905613305?text=Hello%20I%20need%20your%20accounting%20services">
+💬
+</a>
+
+<script>
+function book(service){
+  let msg = "Hello, I am interested in " + service;
+  window.open("https://wa.me/919905613305?text="+encodeURIComponent(msg));
+}
+</script>
+
+</body>
+</html>
